@@ -1,0 +1,8 @@
+
+Introduction to Machine Learning
+Last Updated :
+26 Aug, 2026
+Machine Learning is a technique that allows computers to learn from data and make decisions without explicit programming. It works by identifying patterns in data and using them to make predictions. It is used in areas such as: Image Recognition, Speech Processing, Language Translation and Recommender Systems.
+
+Real-World Example
+If you frequently watch action movies on Netflix, Machine Learning can identify this preference and suggest more action movies or similar shows. Similarly, shopping apps can use your searches, views and purchases to suggest products you may be interested in. These personalized recommendations help users discover relevant content and products more easily.

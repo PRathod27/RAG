@@ -1,0 +1,34 @@
+Why it was required
+
+Need for Machine Learning
+Machine Learning is needed for problems where traditional programming is difficult to scale or requires too many manually defined rules. It can learn patterns from data, automate tasks and make useful predictions.
+
+1. Solving Complex Problems
+ML can handle tasks that are difficult to solve with fixed rules by learning patterns from data.
+
+Examples:
+
+Image and speech recognition
+Language translation and medical diagnosis
+2. Handling Large Amounts of Data
+ML can analyze large datasets to identify patterns, detect anomalies and generate predictions.
+
+Examples:
+
+Fraud detection in financial transactions
+Traffic and demand prediction
+3. Automating Tasks
+ML can automate repetitive tasks, reducing manual effort and improving efficiency.
+
+Examples:
+
+Spam email detection
+Chatbots for customer support
+Invoice and document processing
+4. Personalizing User Experiences
+ML analyzes user behavior and preferences to provide personalized recommendations and content.
+
+Examples:
+
+Music apps recommending songs based on listening habits
+Shopping apps suggesting products based on searches and purchases
